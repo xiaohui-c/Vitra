@@ -1,0 +1,179 @@
+// ============================================
+// 全局 SCSS 变量和 Mixins
+// ============================================
+
+// ============================================
+// 颜色变量
+// ============================================
+$primary-color: #409eff;
+$secondary-color: #67c23a;
+$success-color: #85ce61;
+$warning-color: #e6a23c;
+$danger-color: #f56c6c;
+$error-color: #f56c6c;
+$info-color: #909399;
+
+$color-white: #ffffff;
+$color-black: #000000;
+$color-text-primary: #303133;
+$color-text-secondary: #606266;
+$color-text-disabled: #909399;
+$color-border: #dcdfe6;
+$color-bg: #f5f7fa;
+
+// ============================================
+// 尺寸变量
+// ============================================
+$border-radius-base: 4px;
+$border-radius-small: 2px;
+$border-radius-large: 8px;
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 12px;
+$spacing-lg: 16px;
+$spacing-xl: 24px;
+$spacing-2xl: 32px;
+
+// ============================================
+// 字体变量
+// ============================================
+$font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-size-xs: 12px;
+$font-size-sm: 13px;
+$font-size-base: 14px;
+$font-size-lg: 16px;
+$font-size-xl: 18px;
+$line-height-base: 1.5;
+
+// ============================================
+// 阴影变量
+// ============================================
+$shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+$shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.2);
+
+// ============================================
+// 过渡/动画变量
+// ============================================
+$transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-fade: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-slide: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+// ============================================
+// 媒体查询断点
+// ============================================
+$breakpoint-xs: 480px;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-2xl: 1400px;
+
+// ============================================
+// Mixins
+// ============================================
+
+// 响应式设计 Mixin
+@mixin responsive($breakpoint) {
+  @if $breakpoint == 'xs' {
+    @media (max-width: $breakpoint-xs) {
+      @content;
+    }
+  } @else if $breakpoint == 'sm' {
+    @media (min-width: $breakpoint-sm) {
+      @content;
+    }
+  } @else if $breakpoint == 'md' {
+    @media (min-width: $breakpoint-md) {
+      @content;
+    }
+  } @else if $breakpoint == 'lg' {
+    @media (min-width: $breakpoint-lg) {
+      @content;
+    }
+  } @else if $breakpoint == 'xl' {
+    @media (min-width: $breakpoint-xl) {
+      @content;
+    }
+  } @else if $breakpoint == '2xl' {
+    @media (min-width: $breakpoint-2xl) {
+      @content;
+    }
+  }
+}
+
+// 弹性盒子布局 Mixin
+@mixin flex-center($direction: row) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin flex-between($direction: row) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: space-between;
+  align-items: center;
+}
+
+// 绝对定位居中 Mixin
+@mixin absolute-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+// 文本截断 Mixin
+@mixin text-ellipsis($lines: 1) {
+  @if $lines == 1 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  } @else {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: $lines;
+    overflow: hidden;
+  }
+}
+
+// 清除浮动 Mixin
+@mixin clearfix {
+  &::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+}
+
+// 禁用用户选择 Mixin
+@mixin user-select-none {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+// 按钮样式生成 Mixin
+@mixin button-variant($bg-color, $border-color: $bg-color, $text-color: $color-white) {
+  background-color: $bg-color;
+  border-color: $border-color;
+  color: $text-color;
+  transition: $transition-base;
+  
+  &:hover {
+    opacity: 0.8;
+  }
+  
+  &:active {
+    opacity: 0.6;
+  }
+  
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

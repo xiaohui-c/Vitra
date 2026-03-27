@@ -1,0 +1,65 @@
+:root {
+  /* color palette */
+  --color-primary: #0867ff;
+  --color-primary-hover: #2563eb;
+  --color-secondary: #1e293b;
+  --color-success: #10b981;
+  --color-success-hover: #059669;
+  --color-warning: #f59e0b;
+  --color-warning-hover: #d97706;
+  --color-danger: #ef4444;
+  --color-danger-hover: #dc2626;
+  --color-info: #6b7280;
+  --color-info-hover: #4b5563;
+  --color-white: #ffffff;
+  --color-black: #0f172a;
+  --color-text: #334155;
+  --color-border: #cbd5e1;
+  --color-disabled: #94a3b8;
+
+  /* button colors */
+  --btn-primary-bg: var(--color-primary);
+  --btn-primary-bg-hover: var(--color-primary-hover);
+  --btn-primary-color: var(--color-white);
+  --btn-primary-border: var(--color-primary);
+
+  --btn-success-bg: var(--color-success);
+  --btn-success-bg-hover: var(--color-success-hover);
+  --btn-success-color: var(--color-white);
+  --btn-success-border: var(--color-success);
+
+  --btn-warning-bg: var(--color-warning);
+  --btn-warning-bg-hover: var(--color-warning-hover);
+  --btn-warning-color: var(--color-white);
+  --btn-warning-border: var(--color-warning);
+
+  --btn-danger-bg: var(--color-danger);
+  --btn-danger-bg-hover: var(--color-danger-hover);
+  --btn-danger-color: var(--color-white);
+  --btn-danger-border: var(--color-danger);
+
+  --btn-info-bg: var(--color-info);
+  --btn-info-bg-hover: var(--color-info-hover);
+  --btn-info-color: var(--color-white);
+  --btn-info-border: var(--color-info);
+
+  --btn-disabled-bg: var(--color-disabled);
+  --btn-disabled-color: #f1f5f9;
+  --btn-disabled-border: var(--color-disabled);
+
+  /* spacing */
+  --space-sm: 0.25rem;
+  --space-md: 0.5rem;
+  --space-lg: 0.75rem;
+
+  /* typography */
+  --font-family-base: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-size-base: 0.95rem;
+  --font-size-lg: 1rem;
+  --line-height-base: 1.5;
+
+  /* border */
+  --radius-base: 0.375rem;
+  --border-width: 1px;
+  --transition-default: 0.2s ease;
+}

@@ -1,0 +1,143 @@
+.vitra-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-sm) var(--space-lg);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-color);
+  border: var(--border-width) solid var(--btn-primary-border);
+  border-radius: var(--radius-base);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: all var(--transition-default);
+  user-select: none;
+  height: 2.35rem;
+}
+
+.vitra-button--primary {
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-color);
+  border-color: var(--btn-primary-border);
+}
+.vitra-button--primary:hover {
+  background-color: var(--btn-primary-bg-hover);
+  border-color: var(--btn-primary-bg-hover);
+}
+
+.vitra-button--success {
+  background-color: var(--btn-success-bg);
+  color: var(--btn-success-color);
+  border-color: var(--btn-success-border);
+}
+.vitra-button--success:hover {
+  background-color: var(--btn-success-bg-hover);
+  border-color: var(--btn-success-bg-hover);
+}
+
+.vitra-button--warning {
+  background-color: var(--btn-warning-bg);
+  color: var(--btn-warning-color);
+  border-color: var(--btn-warning-border);
+}
+.vitra-button--warning:hover {
+  background-color: var(--btn-warning-bg-hover);
+  border-color: var(--btn-warning-bg-hover);
+}
+
+.vitra-button--danger {
+  background-color: var(--btn-danger-bg);
+  color: var(--btn-danger-color);
+  border-color: var(--btn-danger-border);
+}
+.vitra-button--danger:hover {
+  background-color: var(--btn-danger-bg-hover);
+  border-color: var(--btn-danger-bg-hover);
+}
+
+.vitra-button--info {
+  background-color: var(--btn-info-bg);
+  color: var(--btn-info-color);
+  border-color: var(--btn-info-border);
+}
+.vitra-button--info:hover {
+  background-color: var(--btn-info-bg-hover);
+  border-color: var(--btn-info-bg-hover);
+}
+
+.vitra-button.is-plain,
+.vitra-button--primary.is-plain,
+.vitra-button--success.is-plain,
+.vitra-button--warning.is-plain,
+.vitra-button--danger.is-plain,
+.vitra-button--info.is-plain {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.vitra-button.is-plain {
+  color: var(--btn-plain-primary-color);
+  border-color: var(--btn-plain-primary-border);
+}
+.vitra-button--success.is-plain {
+  color: var(--btn-plain-success-color);
+  border-color: var(--btn-plain-success-border);
+}
+.vitra-button--warning.is-plain {
+  color: var(--btn-plain-warning-color);
+  border-color: var(--btn-plain-warning-border);
+}
+.vitra-button--danger.is-plain {
+  color: var(--btn-plain-danger-color);
+  border-color: var(--btn-plain-danger-border);
+}
+.vitra-button--info.is-plain {
+  color: var(--btn-plain-info-color);
+  border-color: var(--btn-plain-info-border);
+}
+
+.vitra-button.is-plain:hover {
+  background-color: rgba(148, 163, 184, 0.12);
+}
+
+.vitra-button:disabled,
+.vitra-button.is-disabled {
+  cursor: not-allowed;
+  background-color: var(--color-disabled);
+  border-color: var(--color-disabled);
+  color: #f1f5f9;
+  opacity: 0.8;
+}
+
+.vitra-button.is-round {
+  border-radius: 999px;
+}
+
+.vitra-button.is-circle {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vitra-button.is-circle > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* PostCSS 嵌套写法示例 */
+.vitra-button {
+  &:focus-visible {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 2px;
+  }
+  &[disabled] {
+    opacity: 0.6;
+  }
+}
